@@ -3,9 +3,9 @@ package vista;
 import javax.swing.*;
 import java.awt.*;
 
-public class VentanaConsultas extends JFrame {
+public class VentanaJuegos extends JFrame {
 
-    public VentanaConsultas() {
+    public VentanaJuegos() {
         setTitle("Consultas y Estadísticas");
         setSize(400, 300);
         setLocationRelativeTo(null);

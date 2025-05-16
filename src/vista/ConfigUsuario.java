@@ -10,40 +10,50 @@ import excepciones.YearException;
 import modelo.Videojuego;
 import servicios.VideojuegoServicio;
 
-public class VentanaAdmin extends JFrame {
+public class ConfigUsuario extends JFrame {
 
     private JTextField txtNombre, txtGenero, txtAno, txtNota;
 
-    public VentanaAdmin() {
+    public ConfigUsuario() {
         setTitle("Agregar nuevo videojuego");
         setSize(400, 350);
         setLocationRelativeTo(null);
         setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
-        setLayout(new GridLayout(6, 2, 10, 10));
 
         JLabel lblNombre = new JLabel("Nombre:");
+        lblNombre.setBounds(10, 1, 187, 43);
         JLabel lblGenero = new JLabel("Género:");
+        lblGenero.setBounds(0, 54, 187, 43);
         JLabel lblAno = new JLabel("Año publicación:");
+        lblAno.setBounds(0, 107, 187, 43);
         JLabel lblNota = new JLabel("Nota media inicial:");
+        lblNota.setBounds(0, 160, 187, 43);
 
         txtNombre = new JTextField();
+        txtNombre.setBounds(197, 1, 187, 43);
         txtGenero = new JTextField();
+        txtGenero.setBounds(197, 54, 187, 43);
         txtAno = new JTextField();
+        txtAno.setBounds(197, 107, 187, 43);
         txtNota = new JTextField();
+        txtNota.setBounds(197, 160, 187, 43);
 
         JButton btnGuardar = new JButton("Guardar videojuego");
+        btnGuardar.setBounds(0, 213, 187, 43);
         JButton btnVolver = new JButton("Volver");
+        btnVolver.setBounds(197, 213, 187, 43);
+        getContentPane().setLayout(null);
 
-        add(lblNombre);
-        add(txtNombre);
-        add(lblGenero);
-        add(txtGenero);
-        add(lblAno);
-        add(txtAno);
-        add(lblNota);
-        add(txtNota);
-        add(btnGuardar);
-        add(btnVolver);
+        getContentPane().add(lblNombre);
+        getContentPane().add(txtNombre);
+        getContentPane().add(lblGenero);
+        getContentPane().add(txtGenero);
+        getContentPane().add(lblAno);
+        getContentPane().add(txtAno);
+        getContentPane().add(lblNota);
+        getContentPane().add(txtNota);
+        getContentPane().add(btnGuardar);
+        getContentPane().add(btnVolver);
 
         btnGuardar.addActionListener(new ActionListener() {
             public void actionPerformed(ActionEvent e) {

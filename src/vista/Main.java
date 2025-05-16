@@ -45,7 +45,7 @@ public class Main {
             e.printStackTrace(); 
         }*/
 
-        Frame frm = new Frame();
+        InicioMedGame frm = new InicioMedGame();
         
     }
 
